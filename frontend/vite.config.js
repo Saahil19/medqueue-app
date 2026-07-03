@@ -16,6 +16,7 @@ export default defineConfig({
     },
   },
   server: {
+    host: true,   // Expose to local network (needed for 2-laptop testing)
     port: 5173,
     proxy: {
       '/api': {
